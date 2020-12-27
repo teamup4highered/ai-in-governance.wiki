@@ -7,7 +7,7 @@ Many shared services are similar to public goods, such as public parks or fresh 
 
 A common challenge with shared services is establishing a business model that will ensure sustainable service operations. The nonexcludable services are often financed centrally and offered free of charge to the customers. This may lead to overuse and depletion of the service if customers do not exercise accountability. This is known as the free rider problem in economics.
 
-A common solution is the establishment of a governance structure that will collect fees or taxes from the customers. This governance structure could be bureaucratic and expensive and therefore inefficient in providing fair usage and compliance with applicable laws.
+A common solution is the establishment of a governance structure that will collect fees or taxes from the customers. This governance structure could be bureaucratic and expensive and therefore inefficient in providing fair use and compliance with applicable laws.
 
 This project is dedicated to describing a governance structure for shared services that will provide a solution to the free rider problem. The governance structure is based on Autonomous Economic Democracy, a workplace democracy that is self-governed by its laws without hierarchical oversight.
 
