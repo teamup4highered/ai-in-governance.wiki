@@ -1,0 +1,22 @@
+# Use Case: Autonomous Economic Democracy applied to Enterprise Shared Services
+
+## The Idea
+Shared services in enterprises refer to group or company resources that are shared by more than one unit within the organization. Usually, one unit acts as a service owner and runs the service. The rest of the units in the organization are the customers. Examples of shared services are company gardens, financial, procurement or IT services. 
+
+Many shared services are similar to public goods, such as public parks or fresh air, because they are nonrival and nonexcludable. Nonrival refers to the same service being consumed by more than one customer and nonexcludable refers to not being able to exclude people from using the service or the resource once it is created. 
+
+A common challenge with shared services is establishing a business model that will ensure sustainable service operations. The nonexcludable services are often financed centrally and offered free of charge to the customers. This may lead to overuse and depletion of the service if customers do not exercise accountability. This is known as the free rider problem in economics.
+
+A common solution is the establishment of a governance structure that will collect fees or taxes from the customers. This governance structure could be bureaucratic and expensive and therefore inefficient in providing fair usage and compliance with applicable laws.
+
+This project is dedicated to describing a governance structure for shared services that will provide a solution to the free rider problem. The governance structure is based on Autonomous Economic Democracy, a workplace democracy that is self-governed by its laws without hierarchical oversight.
+
+## Applications
+* Facilities: Gardens
+* IT: Computer Lab, Help Desk, Backup Service Infrastructure
+* Financial: Accounts payable/receivable, Journal entries
+* Supply Chain Management: Procurement
+* HR
+
+# #VioLetsReadAI
+A twitter feed
