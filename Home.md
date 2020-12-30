@@ -1,5 +1,5 @@
 # Welcome to the AI in Governance wiki!
-This is an open discussion project. Ideas, feedback and contributions are welcome.
+This is an open discussion project started in December 2020. Visit this page often as we develop the project. Ideas, feedback, code and contributions to the purpose are welcome.
 
 # Use Case: Autonomous Economic Democracy applied to Enterprise Shared Services
 
@@ -21,5 +21,5 @@ This project is dedicated to describing a governance structure for shared servic
 * Supply Chain Management: Procurement
 * HR
 
-# #VioLetsReadAI 
+# Twitter hashtags worth following
 We share interesting reads in AI in [our twitter hashtag #VioLetsReadAI](https://twitter.com/hashtag/VioLetsReadAI).
