@@ -22,4 +22,4 @@ This project is dedicated to describing a governance structure for shared servic
 * HR
 
 # Our Twitter hashtags worth following
-* [#VioLetsReadAI](https://twitter.com/hashtag/VioLetsReadAI): We share interesting reads in AI
+* [#VioLetsReadAI](https://twitter.com/hashtag/VioLetsReadAI) is for sharing interesting reads in AI
