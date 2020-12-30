@@ -21,5 +21,5 @@ This project is dedicated to describing a governance structure for shared servic
 * Supply Chain Management: Procurement
 * HR
 
-# Twitter hashtags worth following
-We share interesting reads in AI in [our twitter hashtag #VioLetsReadAI](https://twitter.com/hashtag/VioLetsReadAI).
+# Our Twitter hashtags worth following
+* [#VioLetsReadAI](https://twitter.com/hashtag/VioLetsReadAI): We share interesting reads in AI
