@@ -1,5 +1,5 @@
 # Welcome to the AI in Governance wiki!
-This is an open discussion project started in December 2020 as part of a [Quantic School of Business and Technology](https://quantic.edu/) capstone project. Visit this page often as we develop the project. Ideas, feedback, code and contributions to the purpose are welcome.
+This is an open discussion project started in December 2020. Visit this page often as we develop the project. Ideas, feedback, code and contributions to the purpose are welcome.
 
 # Use Case: Autonomous Economic Democracy applied to Enterprise Shared Services
 
