@@ -1,5 +1,5 @@
 # Welcome to the AI in Governance wiki!
-This is an open discussion project started in December 2020. Visit this page often as we develop the project. Ideas, feedback, code and contributions to the purpose are welcome.
+This is an open discussion project started in December 2020. We will be updating this page as we develop the project. Ideas, feedback, code and contributions to the purpose are welcome.
 
 # Use Case: Autonomous Economic Democracy applied to Enterprise Shared Services
 
