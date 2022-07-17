@@ -24,3 +24,7 @@ This project is dedicated to describing a governance structure for shared servic
 # Our Twitter hashtags worth following
 * [#VioLetsReadAI](https://twitter.com/hashtag/VioLetsReadAI) is for sharing interesting reads in AI
 * https://www.onthecommons.org/magazine/elinor-ostroms-8-principles-managing-commmons
+
+# Resources
+* [Computational Democracy](https://compdemocracy.org/)
+* [Polis](https://pol.is/)
