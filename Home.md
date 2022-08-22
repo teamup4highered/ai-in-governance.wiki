@@ -28,3 +28,4 @@ This project is dedicated to describing a governance structure for shared servic
 # Resources
 * [Computational Democracy](https://compdemocracy.org/)
 * [Polis](https://pol.is/)
+* [Preserving Our Commons With Blockchain Technology](https://www.thenextevolution.com/2018/09/10/preserving-our-commons-with-blockchain-technology/)
