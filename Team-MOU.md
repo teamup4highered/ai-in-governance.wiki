@@ -16,8 +16,8 @@ An MOU is for setting clarity about fair contributions for all team members.
 2. Committed to checking the primary communication channels once a day and responding to any questions or polls immediately.
 
 # Team Governance
-1. Complete peer feedback weekly to give feedback to team members about their work.
-1. Decisions will be made by voting asynchronously within a limited time.
+1. Complete **peer feedback** weekly to give feedback to team members about their work.
+1. Decisions will be made by _Team Leadership_ members voting asynchronously within a limited time.
 1. Team members can choose to leave the Team at any time.
 
 # Data Privacy
