@@ -27,7 +27,7 @@ Protect personal and identifiable information about team members and other proje
 
 The peer feedback helps the team acknowledge all types of contributions from all team members. 
 
-For each week's submission, the team members will complete this Peer Feedback to help their peers learn and grow as the project progresses. Each team member will provide a report on what he/she completed during the week. Then each team member will acknowledge the contributions from each of their peers letting them know if their role was _Team Leadership role_, _Advisory role_ or _Observer role_.
+For each week's submission, the team members will complete this Peer Feedback to help their peers learn and grow as the project progresses. Each team member will provide a report on what he/she completed during the week. Then each team member will acknowledge the contributions from each of their peers letting them know if their role was _Team Leadership_, _Advisory_ or _Observer_.
 
 - [ ] Acknowledge _Team Leadership role_ if all of these were demonstrated by your colleague:
   - [ ] My colleague contributes with exemplary work. The quality of the work submitted adds exceptional value to the project during the week and amplifies the contributions from the rest of the team.  
