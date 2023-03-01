@@ -30,3 +30,4 @@ This project is dedicated to describing a governance structure for shared servic
 * [Polis](https://pol.is/)
 * [Preserving Our Commons With Blockchain Technology](https://www.thenextevolution.com/2018/09/10/preserving-our-commons-with-blockchain-technology/)
 * [The anti-CEO playbook](https://www.ted.com/talks/hamdi_ulukaya_the_anti_ceo_playbook)
+* [Team MOU](https://github.com/teamup4highered/ai-in-governance/wiki/Team-MOU)
