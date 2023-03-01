@@ -33,5 +33,5 @@ For each week's submission, the team members will complete this Peer Feedback to
   - [ ] My colleague contributes with exemplary work. The quality of the work submitted adds exceptional value to the project during the week and amplifies the contributions from the rest of the team.  
   - [ ] My colleague helps me and the rest of the team complete our own work better by sharing knowledge and inspiring us to achieve more with their feedback.
   - [ ] It was a pleasure to work with my colleague during the week because he/she is a clear communicator with a fair, open and positive attitude.
-- [ ] Acknowledge _Advisory role_ if my colleague demonstrates some of the Team Leadership role qualities.
-- [ ] Acknowledge Observer Role if my colleague showed support for the project by following and observing our progress.
+- [ ] Acknowledge _Advisory role_ if my colleague demonstrates some of the _Team Leadership role_ qualities.
+- [ ] Acknowledge _Observer role_ if my colleague showed support for the project by following and observing our progress.
